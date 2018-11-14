@@ -12,7 +12,7 @@ La serie ha ganado diferentes premios Eisner a lo largo de los años:
 | 2012 | Best Letterer                         | Usagi Yojimbo               |
 | 2015 | Best Letterer                         | Usagi Yojimbo               |
 
-![alt text]()
+![alt text](https://github.com/AitorCour/Markdown/blob/master/usagi1.jpg)
 
 [Go to Page 1](page1)
 
