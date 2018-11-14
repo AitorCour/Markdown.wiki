@@ -1,4 +1,4 @@
-#Usagi Yojimbo
+# Usagi Yojimbo
 
 Cómic creado por Stan Sakai a mediados de los 80'
 
