@@ -1,4 +1,6 @@
-Welcome to the Markdown wiki!
+#Usagi Yojimbo
+
+Cómic creado por Stan Sakai a mediados de los 80'
 
 [Go to Page 1](page1)
 
