@@ -1,5 +1,5 @@
 Welcome to the Markdown wiki!
 
-[Go to Next Page](page1)
+[Go to Page 1](page1)
 
-[Go to Next Page 3](page2)
+[Go to Page 2](page2)
