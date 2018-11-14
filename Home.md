@@ -9,6 +9,8 @@ La serie ha ganado diferentes premios Eisner a lo largo de los años:
 | 1996 | Best Letterer                         | Groo and Usagi Yojimbo      |
 | 1996 | Talent Deserving of Wider Recognition | Usagi Yojimbo               |
 | 1999 | Best Serialized Story                 | Usagi Yojimbo "Grasscutter" |
+| 2012 | Best Letterer                         | Usagi Yojimbo               |
+| 2015 | Best Letterer                         | Usagi Yojimbo               |
 
 [Go to Page 1](page1)
 
