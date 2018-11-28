@@ -5,6 +5,7 @@ Además, el autor tiene una pagina oficial, donde se pueden encontrar cosas como
 * Una galeria de arte.
 * Merchandising...
 
+![alt text](https://github.com/AitorCour/Markdown/blob/master/art.jpg)
 [Ir a la página](http://stansakai.com/)
 
 
