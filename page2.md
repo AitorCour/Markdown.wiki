@@ -1,6 +1,11 @@
 # Website Oficial
 Además, el autor tiene una pagina oficial, donde se pueden encontrar cosas como:
 * Eventos a los que asistirá.
+* Arte original que comprar.
+* Una galeria de arte.
+* Merchandising...
+
+[Ir a la página](http://stansakai.com/)
 
 
 [Return to Home Page](Home)
